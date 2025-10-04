@@ -75,6 +75,159 @@
   opacity: 0.9;
 }
 
+.hero {
+  position: relative;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  background-image: url("https://www.voicene.com/products/img/img1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(20, 167, 226);
+}
+.hero__overlay {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero__content {
+  text-align: center;
+  max-width: 600px;
+  margin-left: 500px;
+  margin-bottom: 90px;
+  font-size: 40px;
+}
+
+.donation-section {
+  padding: 4rem 2rem;
+  background-color: white;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.text-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.text-column h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ea580c;
+  margin-bottom: 1.5rem;
+}
+
+.text-column p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #6b7280;
+  text-align: justify;
+}
+
+.image-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.image-column img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  display: block;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 968px) {
+  .content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .text-column h2 {
+    font-size: 1.5rem;
+  }
+  .text-column p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+@media (max-width: 768px) {
+  .donation-section {
+    padding: 2rem 1rem;
+  }
+  .content-wrapper {
+    gap: 1.5rem;
+  }
+}
+.it-careers-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.image-column {
+  flex: 1;
+  min-width: 0;
+}
+.image-column img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.text-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.text-column p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #333333;
+  text-align: justify;
+}
+
+@media (max-width: 968px) {
+  .content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .image-column,
+  .text-column {
+    flex: 1 1 100%;
+  }
+  .text-column p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+@media (max-width: 768px) {
+  .it-careers-section {
+    padding: 2rem 1rem;
+  }
+  .content-wrapper {
+    gap: 1.5rem;
+  }
+}
 .footer {
   background-color: black;
   padding: 40px;
@@ -141,105 +294,6 @@
 }
 .footer__bottom .footer__back-to-top:hover {
   background-color: #999;
-}
-
-.hero {
-  position: relative;
-  font-family: Arial, Helvetica, sans-serif;
-  height: 100%;
-  background-image: url("https://www.verdict.co.uk/wp-content/uploads/2021/04/shutterstock_1583248045.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: rgb(20, 167, 226);
-}
-.hero__overlay {
-  width: 80%;
-  height: 100%;
-  padding: 60px 5%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.hero p {
-  color: white;
-}
-.hero__content {
-  text-align: left;
-  max-width: 600px;
-  margin-bottom: 60px;
-}
-.hero__content h1 {
-  font-size: 42px;
-  font-weight: 800;
-  margin-bottom: 20px;
-}
-.hero__content p {
-  font-size: 18px;
-  line-height: 1.6;
-}
-.hero__buttons {
-  margin-top: 30px;
-}
-.hero__buttons .btn {
-  display: inline-block;
-  padding: 12px 24px;
-  margin-right: 15px;
-  border-radius: 30px;
-  background: transparent;
-  color: white;
-  border: 2px solid rgb(20, 167, 226);
-  font-weight: bold;
-  transition: all 0.3s ease;
-}
-.hero__buttons .btn:hover {
-  background: rgb(20, 167, 226);
-  color: RED;
-}
-.hero__buttons .btn--outline {
-  background: none;
-  color: white;
-  border: 2px solid rgb(20, 167, 226);
-}
-.hero__buttons .btn--outline:hover {
-  background: rgb(20, 167, 226);
-  color: red;
-}
-.hero__cards {
-  display: flex;
-  gap: 15px;
-  justify-content: flex-start;
-  flex-wrap: wrap;
-  margin-bottom: 30px;
-}
-.hero__cards .card {
-  background: #fff;
-  color: #001f4d;
-  padding: 20px;
-  border-radius: 20px;
-  width: 260px;
-  text-align: center;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease;
-}
-.hero__cards .card:hover {
-  transform: translateY(-8px);
-}
-.hero__cards .card img {
-  width: 100%;
-  height: 70%;
-  border-radius: 10px;
-  margin-bottom: 20px;
-}
-.hero__cards .card h3 {
-  font-size: 16px;
-  font-weight: 600;
-  margin-bottom: 10px;
-  color: rgb(20, 167, 226);
-}
-.hero__cards .card span {
-  font-size: 14px;
-  color: red;
 }
 
 * {
